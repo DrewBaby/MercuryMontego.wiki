@@ -1,1 +1,1 @@
-Sample
+![Class Diagram](https://i.imgur.com/xzlCFlM.png)
