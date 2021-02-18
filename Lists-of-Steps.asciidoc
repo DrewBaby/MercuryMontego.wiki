@@ -9,7 +9,7 @@
           5. Phone# 
           6. Age 
           7. Gamer tag(s) 
-          8. Notification preference 
+          8. Notification preference
      4. Click on submit to complete sign up 
      5. You will land back on main landing page 
      6. Confirm by Signing in. 
