@@ -1,1 +1,1 @@
-![](https://github.com/DrewBaby/MercuryMontego/blob/main/ProjectImg/ActivityFlow.png)
+![](https://github.com/DrewBaby/MercuryMontego/blob/main/ProjectImg/AvtivityFlow.png)
