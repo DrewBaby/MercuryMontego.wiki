@@ -1,1 +1,3 @@
-Sample
+Once enrolled, member will be able to build their own custom list of games based on their search preference.  Once associated to their profile, members will be able to rate the games, review the rich content provided and provide / exchange comments with other members about the games you are interested in.  
+
+The initial scope will be a proof of concept, localized in English and hosted primarily for North America users. 
