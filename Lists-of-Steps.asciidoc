@@ -1,69 +1,82 @@
 1. Membership Registration
-     1. Go to Game Club R Us Membership site 
-     2. In the upper left-hand corner, click on new membership 
-     3. On the sign-up page fill in your  
-          1. Username / Password 
-          2. First and last name 
-          3. Email address  
-          4. Personal Address 
-          5. Phone# 
-          6. Age 
-          7. Gamer tag(s) 
-          8. Notification preference
-     4. Click on submit to complete sign up 
-     5. You will land back on main landing page 
-     6. Confirm by Signing in. 
-2. Accessing Membership Portal 
-     1. Go to Game Club R Us Membership site 
-     2. In the upper left hand corner, click on sign 
-     3. Sign-in box will appear  
-     4. Type in your Username  in the Username field 
-     5. Type in password in the password field  
-     6. Click the sign-in button to authenticate into the site 
-     7. You will be redirected to the main landing  
+
+     1 Go to Game Club R Us Membership site 
+     2 In the upper left-hand corner, click on new membership 
+     3 On the sign-up page fill in your  
+          1 Username / Password 
+          2 First and last name 
+          3 Email address  
+          4 Personal Address 
+          5 Phone# 
+          6 Age 
+          7 Gamer tag(s) 
+          8 Notification preference
+     4 Click on submit to complete sign up 
+     5 You will land back on main landing page 
+     6 Confirm by Signing in.
+ 
+2. Accessing Membership Portal
+
+     1 Go to Game Club R Us Membership site 
+     2 In the upper left hand corner, click on sign 
+     3 Sign-in box will appear  
+     4 Type in your Username  in the Username field 
+     5 Type in password in the password field  
+     6 Click the sign-in button to authenticate into the site 
+     7 You will be redirected to the main landing 
+ 
 3. Search List - Name field 
-     1. On the main landing page, click on the "Search Button 
-     2. Redirect to Search page with list of games 
-     3. Choose filter option to see filter fields 
-     4. Select Name field  
-     5. Type in the name of the game in question 
-     6. As you type it will dynamically filter as you type each letter 
-     7. Sort the list to identify what you are searching for.   
-     8. You can filter further by selecting the following: 
-          1. Platform  
-          2. Field 
-          3. Company  
-          4. Theme 
-     9. Complete this to see your desired result.  
-4. Add Game selections to User Profile  
-     1. After completing search step, you will see each record within a a table layout with checkboxes to the left 
-     2. Identify the game record  
-     3. Click on checkbox to select the ones of interest   (Please note you can select multiple records) 
-     4. Once complete, click on he submit button to complete your selection. 
-     5. Your will be Redirected to the profile page where the list of selected records reside 
+
+     1 On the main landing page, click on the "Search Button 
+     2 Redirect to Search page with list of games 
+     3 Choose filter option to see filter fields 
+     4 Select Name field  
+     5 Type in the name of the game in question 
+     6 As you type it will dynamically filter as you type each letter 
+     7 Sort the list to identify what you are searching for.   
+     8 You can filter further by selecting the following: 
+          1 Platform  
+          2 Field 
+          3 Company  
+          4 Theme 
+     9 Complete this to see your desired result.
+  
+4. Add Game selections to User Profile 
+ 
+     1 After completing search step, you will see each record within a a table layout with checkboxes to the left 
+     2 Identify the game record  
+     3 Click on checkbox to select the ones of interest   (Please note you can select multiple records) 
+     4 Once complete, click on he submit button to complete your selection. 
+     5 Your will be Redirected to the profile page where the list of selected records reside 
+
 5. Delete Game selection to  User Profile  
-     1. On the main Landing page, click on button to take you to the assign game list  
-     2. Scroll through the list until you have identified the game(s) in the list you would like to dissociate 
-     3. Click on checkbox to select the ones of interest (Please note you can select multiple records) 
-     4. Once complete, click on he submit button to complete your selection. 
-     5. A pop will indicate the work is complete  
-     6. Your will be Redirected to the profile page where the list of selected records reside 
+
+     1 On the main Landing page, click on button to take you to the assign game list  
+     2 Scroll through the list until you have identified the game(s) in the list you would like to dissociate 
+     3 Click on checkbox to select the ones of interest (Please note you can select multiple records) 
+     4 Once complete, click on he submit button to complete your selection. 
+     5 A pop will indicate the work is complete  
+     6 Your will be Redirected to the profile page where the list of selected records reside 
+
 6. Add Comments to selected Game 
-     1. On the main Landing page, click on button to take you to the assign game list  
-     2. Scroll through the list until you have identified the game in the list you would like to comment on 
-     3. Double click on the game name / ID to open up the detail page 
-     4. At the bottom you will see the comment section with the option to add or delete your previous comments if needed  
-     5. Click on "Add your comments" 
-     6. Fill in your comments (Ex. This game is the best above all else) 
-     7. Click on submit to save the change 
-     8. You will see your addition.  
-     9. Please note that we are using ajax and the page will not refresh.  
+
+     1 On the main Landing page, click on button to take you to the assign game list  
+     2 Scroll through the list until you have identified the game in the list you would like to comment on 
+     3 Double click on the game name / ID to open up the detail page 
+     4 At the bottom you will see the comment section with the option to add or delete your previous comments if needed  
+     5 Click on "Add your comments" 
+     6 Fill in your comments (Ex. This game is the best above all else) 
+     7 Click on submit to save the change 
+     8 You will see your addition.  
+     9 Please note that we are using ajax and the page will not refresh.  
+
 7. Delete Comments to selected Game 
-     1. On the main Landing page, click on button to take you to the assign game list  
-     2. Scroll through the list until you have identified the game in the list you would like to comment on 
-     3. Double click on the game name / ID to open up the detail page 
-     4. At the bottom you will see the comment section with the option to add or delete your previous comments if needed  
-     5. Click on "Delete your comments" 
-     6. When confirmation decision box appear, click yes to commit the change  
-     7.You will see the change immediately 
-     8. Please note that we are using ajax and the page will not refresh. 
+
+     1 On the main Landing page, click on button to take you to the assign game list  
+     2 Scroll through the list until you have identified the game in the list you would like to comment on 
+     3 Double click on the game name / ID to open up the detail page 
+     4 At the bottom you will see the comment section with the option to add or delete your previous comments if needed  
+     5 Click on "Delete your comments" 
+     6 When confirmation decision box appear, click yes to commit the change  
+     7 You will see the change immediately 
+     8 Please note that we are using ajax and the page will not refresh. 
