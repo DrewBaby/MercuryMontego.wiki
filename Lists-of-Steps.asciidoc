@@ -1,7 +1,7 @@
 1. Membership Registration
-     1. Go to Game Club R Us Membership site 
-     2. In the upper left-hand corner, click on new membership 
-     3. On the sign-up page fill in your  
+   1a. Go to Game Club R Us Membership site 
+   1b. In the upper left-hand corner, click on new membership 
+   1c. On the sign-up page fill in your  
           1. Username / Password 
           2. First and last name 
           3. Email address  
