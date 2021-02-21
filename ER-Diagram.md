@@ -51,6 +51,15 @@ CREATE TABLE [videoGameTable] (
 )
 GO
 
+CREATE TABLE [videoGameUserContent] (
+  [pKey] int PRIMARY KEY IDENTITY(1, 1),
+  [userID] nvarchar(255) NOT NULL,
+  [gameID] nvarchar(255) NOT NULL,
+  [userRating] decimal NOT NULL,
+  [userReview] nvarchar(255) NOT NULL
+)
+GO
+
 CREATE TABLE [videoGamePlatforms] (
   [pKey] int PRIMARY KEY IDENTITY(1, 1),
   [gameID] nvarchar(255) NOT NULL,
@@ -96,6 +105,12 @@ ALTER TABLE [personalUserTrackedGames] ADD FOREIGN KEY ([userID]) REFERENCES [us
 GO
 
 ALTER TABLE [personalUserTrackedGames] ADD FOREIGN KEY ([gameID]) REFERENCES [videoGameTable] ([gameID])
+GO
+
+ALTER TABLE [videoGameUserContent] ADD FOREIGN KEY ([userID]) REFERENCES [userAccount] ([userID])
+GO
+
+ALTER TABLE [videoGameUserContent] ADD FOREIGN KEY ([gameID]) REFERENCES [videoGameTable] ([gameID])
 GO
 
 ALTER TABLE [videoGamePlatforms] ADD FOREIGN KEY ([gameID]) REFERENCES [videoGameTable] ([gameID])
