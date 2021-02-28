@@ -1,27 +1,8 @@
-|field|type|description|
-|-----|----|-----------|
-|category|Category Enum|The organization that has issued a specific rating|
-|content_descriptions|String|Array of Age Rating Content Description IDs|
-|rating|Rating Enum|The title of an age rating|
-|rating_cover_url|String|The url for the image of a age rating|
-|synopsis|String|A free text motivating a rating|
+# Game Club API Calls and Data Models
 
 
-|field|type|description|
-|-----|----|-----------|
-|alpha_channel|boolean|
-|animated|boolean|
-|checksum|uuid|Hash of the object|
-|game|Reference ID for Game|The game this artwork is associated with|
-|height|Integer|The height of the image in pixels|
-|image_id|String|The ID of the image used to construct an IGDB image link|
-|url|String|The website address (URL) of the item|
-|width|Integer|The width of the image in pixels|
-
-
-
-
-
+## Age Rating
+**Request Path** - https://api.igdb.com/v4/age_ratings
 
 |field|type|description|
 |:-:|:-:|:-:|
@@ -31,6 +12,8 @@
 |rating_cover_url|String|The url for the image of a age rating|
 |synopsis|String|A free text motivating a rating|
 
+## Artwork
+**Request Path** - https://api.igdb.com/v4/artworks
 
 
 |field|type|description|
@@ -43,6 +26,10 @@
 |image_id|String|The ID of the image used to construct an IGDB image link|
 |url|String|The website address (URL) of the item|
 |width|Integer|The width of the image in pixels|
+
+
+## Character
+**Request Path** - https://api.igdb.com/v4/characters
 
 
 
@@ -64,6 +51,10 @@
 
 
 
+## Cover
+**Request Path** - https://api.igdb.com/v4/covers
+
+
 |field|type|description|
 |:-:|:-:|:-:|
 |alpha_channel|boolean||
@@ -74,6 +65,11 @@
 |image_id|String|The ID of the image used to construct an IGDB image link|
 |url|String|The website address (URL) of the item|
 |width|Integer|The width of the image in pixels|
+
+
+## Game 
+**Request Path** - https://api.igdb.com/v4/games
+
 
 |field|type|description|
 |:-:|:-:|:-:|
@@ -128,6 +124,8 @@
 |websites|Array of Website IDs|Websites associated with this game|
 
 
+## Genre
+**Request Path** - https://api.igdb.com/v4/genres
 
 
 |field|type|description|
